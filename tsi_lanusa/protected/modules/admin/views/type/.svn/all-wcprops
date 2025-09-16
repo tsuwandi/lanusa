@@ -1,0 +1,35 @@
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/lanusa/!svn/ver/543/protected/modules/admin/views/type
+END
+update.php
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/lanusa/!svn/ver/4/protected/modules/admin/views/type/update.php
+END
+create.php
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/lanusa/!svn/ver/4/protected/modules/admin/views/type/create.php
+END
+admin.php
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/lanusa/!svn/ver/504/protected/modules/admin/views/type/admin.php
+END
+_form.php
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/lanusa/!svn/ver/4/protected/modules/admin/views/type/_form.php
+END
+view.php
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/lanusa/!svn/ver/543/protected/modules/admin/views/type/view.php
+END

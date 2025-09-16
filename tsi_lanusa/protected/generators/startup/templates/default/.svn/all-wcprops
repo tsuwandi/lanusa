@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/lanusa/!svn/ver/3/protected/generators/startup/templates/default
+END
+activerecord.php
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/lanusa/!svn/ver/3/protected/generators/startup/templates/default/activerecord.php
+END
+crudcontroller.php
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/lanusa/!svn/ver/3/protected/generators/startup/templates/default/crudcontroller.php
+END
+controller.php
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/lanusa/!svn/ver/3/protected/generators/startup/templates/default/controller.php
+END
+useridentity.php
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/lanusa/!svn/ver/3/protected/generators/startup/templates/default/useridentity.php
+END

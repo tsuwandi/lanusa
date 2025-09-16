@@ -1,0 +1,185 @@
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/lanusa/!svn/ver/545/protected/modules/report/components
+END
+AdjustmentSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/lanusa/!svn/ver/519/protected/modules/report/components/AdjustmentSummary.php
+END
+IndentSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/lanusa/!svn/ver/509/protected/modules/report/components/IndentSummary.php
+END
+TransferSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/lanusa/!svn/ver/519/protected/modules/report/components/TransferSummary.php
+END
+HppSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/lanusa/!svn/ver/506/protected/modules/report/components/HppSummary.php
+END
+SaleChequeSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/lanusa/!svn/ver/529/protected/modules/report/components/SaleChequeSummary.php
+END
+AgingPayableSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/lanusa/!svn/ver/506/protected/modules/report/components/AgingPayableSummary.php
+END
+SaleInvoiceSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/lanusa/!svn/ver/509/protected/modules/report/components/SaleInvoiceSummary.php
+END
+BankBookSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/lanusa/!svn/ver/506/protected/modules/report/components/BankBookSummary.php
+END
+SaleCustomerSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/lanusa/!svn/ver/520/protected/modules/report/components/SaleCustomerSummary.php
+END
+PurchasePaymentSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/lanusa/!svn/ver/519/protected/modules/report/components/PurchasePaymentSummary.php
+END
+ReceiveSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/lanusa/!svn/ver/509/protected/modules/report/components/ReceiveSummary.php
+END
+PurchaseChequeSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/lanusa/!svn/ver/509/protected/modules/report/components/PurchaseChequeSummary.php
+END
+PurchaseSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/lanusa/!svn/ver/509/protected/modules/report/components/PurchaseSummary.php
+END
+SalePaymentSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/lanusa/!svn/ver/509/protected/modules/report/components/SalePaymentSummary.php
+END
+SaleDownpaymentSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/lanusa/!svn/ver/509/protected/modules/report/components/SaleDownpaymentSummary.php
+END
+InventorySummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/lanusa/!svn/ver/520/protected/modules/report/components/InventorySummary.php
+END
+SaleItemSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/lanusa/!svn/ver/541/protected/modules/report/components/SaleItemSummary.php
+END
+StockGlobalSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/lanusa/!svn/ver/506/protected/modules/report/components/StockGlobalSummary.php
+END
+PurchaseReceiptSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/lanusa/!svn/ver/509/protected/modules/report/components/PurchaseReceiptSummary.php
+END
+JournalVoucherSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/lanusa/!svn/ver/529/protected/modules/report/components/JournalVoucherSummary.php
+END
+SaleReturnSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/lanusa/!svn/ver/509/protected/modules/report/components/SaleReturnSummary.php
+END
+StockSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/lanusa/!svn/ver/506/protected/modules/report/components/StockSummary.php
+END
+ReceiveItemSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/lanusa/!svn/ver/506/protected/modules/report/components/ReceiveItemSummary.php
+END
+StockLocalSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/lanusa/!svn/ver/545/protected/modules/report/components/StockLocalSummary.php
+END
+DeliveryPriceSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/lanusa/!svn/ver/506/protected/modules/report/components/DeliveryPriceSummary.php
+END
+DeliverySummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/lanusa/!svn/ver/520/protected/modules/report/components/DeliverySummary.php
+END
+PurchaseItemSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/lanusa/!svn/ver/506/protected/modules/report/components/PurchaseItemSummary.php
+END
+AgingScheduleSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/lanusa/!svn/ver/506/protected/modules/report/components/AgingScheduleSummary.php
+END
+SaleReceiptSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/lanusa/!svn/ver/509/protected/modules/report/components/SaleReceiptSummary.php
+END
+PurchaseReturnSummary.php
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/lanusa/!svn/ver/519/protected/modules/report/components/PurchaseReturnSummary.php
+END

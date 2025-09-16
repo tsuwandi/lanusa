@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/lanusa/!svn/ver/552/protected/modules/transaction/views/journalVoucher
+END
+create.php
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/lanusa/!svn/ver/552/protected/modules/transaction/views/journalVoucher/create.php
+END
+_detail.php
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/lanusa/!svn/ver/552/protected/modules/transaction/views/journalVoucher/_detail.php
+END
+view.php
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/lanusa/!svn/ver/548/protected/modules/transaction/views/journalVoucher/view.php
+END

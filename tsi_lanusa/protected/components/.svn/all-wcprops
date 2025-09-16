@@ -1,0 +1,83 @@
+K 25
+svn:wc:ra_dav:version-url
+V 41
+/lanusa/!svn/ver/553/protected/components
+END
+ActiveRecord.php
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/lanusa/!svn/ver/501/protected/components/ActiveRecord.php
+END
+SelectionController.php
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/lanusa/!svn/ver/307/protected/components/SelectionController.php
+END
+MonthlyTransactionActiveRecord.php
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/lanusa/!svn/ver/544/protected/components/MonthlyTransactionActiveRecord.php
+END
+Search.php
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/lanusa/!svn/ver/474/protected/components/Search.php
+END
+UserIdentity.php
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/lanusa/!svn/ver/529/protected/components/UserIdentity.php
+END
+CrudController.php
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/lanusa/!svn/ver/4/protected/components/CrudController.php
+END
+Controller.php
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/lanusa/!svn/ver/256/protected/components/Controller.php
+END
+SqlViewGenerator.php
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/lanusa/!svn/ver/553/protected/components/SqlViewGenerator.php
+END
+AccountingJournalHelper.php
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/lanusa/!svn/ver/56/protected/components/AccountingJournalHelper.php
+END
+ReportHelper.php
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/lanusa/!svn/ver/165/protected/components/ReportHelper.php
+END
+TaxConnectionChecking.php
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/lanusa/!svn/ver/68/protected/components/TaxConnectionChecking.php
+END
+NumberWord.php
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/lanusa/!svn/ver/305/protected/components/NumberWord.php
+END
+SqlGenerator.php
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/lanusa/!svn/ver/460/protected/components/SqlGenerator.php
+END

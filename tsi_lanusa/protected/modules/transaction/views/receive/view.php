@@ -1,0 +1,64 @@
+<?php
+$this->breadcrumbs=array(
+	'Receive'=>array('/transaction/receive/create'),
+	'View',
+);?>
+
+<h1><?php echo $this->id . '/' . $this->action->id; ?></h1>
+
+<?php $this->widget('zii.widgets.CDetailView', array(
+	'data'=>$receive,
+	'attributes'=>array(
+		array(
+			'label'=>'Penerimaan #',
+			'value'=>$receive->getCodeNumber(ReceiveHeader::CN_CONSTANT),
+		),
+		array(
+			'label'=>'Tanggal',
+			'value'=>$receive->date,
+		),
+		array(
+			'label'=>'Pembelian #',
+			'value'=>$purchaseHeader->getCodeNumber(PurchaseHeader::CN_CONSTANT),
+		),
+		array(
+			'label'=>'Faktur #',
+			'value'=>$receive->reference,
+		),
+		array(
+			'label'=>'Supplier',
+			'value'=>$purchaseHeader->supplier->company,
+		),
+		array(
+			'label'=>'Gudang',
+			'value'=>$warehouse->name,
+		),
+		array(
+			'label'=>'Catatan',
+			'value'=>$receive->note,
+		),
+	),
+)); ?>
+
+<?php $this->widget('zii.widgets.grid.CGridView', array(
+	'id'=>'purchase-detail-grid',
+	'dataProvider'=>$detailsDataProvider,
+	'columns'=>array(
+		'product.name: Nama Barang',
+		'product.size: Ukuran',
+		array(
+			'header'=>'Jumlah Terima',
+			'value'=>'number_format($data->quantity, 0)',
+			'htmlOptions'=>array(
+				'style'=>'text-align: right',
+			),
+		),
+		'product.unit.name: Satuan',
+	),
+)); ?>
+
+<div id="link">
+	<?php echo CHtml::link('Create', array('create')); ?>
+	<?php echo CHtml::link('Manage', array('admin')); ?>
+	<?php echo CHtml::link('Print', array('memo', 'id'=>$receive->id), array('target'=>'_blank')); ?>
+</div>

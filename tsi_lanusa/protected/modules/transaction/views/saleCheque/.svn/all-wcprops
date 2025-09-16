@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/lanusa/!svn/ver/548/protected/modules/transaction/views/saleCheque
+END
+update.php
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/lanusa/!svn/ver/547/protected/modules/transaction/views/saleCheque/update.php
+END
+memo.php
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/lanusa/!svn/ver/548/protected/modules/transaction/views/saleCheque/memo.php
+END
+create.php
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/lanusa/!svn/ver/547/protected/modules/transaction/views/saleCheque/create.php
+END
+admin.php
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/lanusa/!svn/ver/547/protected/modules/transaction/views/saleCheque/admin.php
+END
+_form.php
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/lanusa/!svn/ver/548/protected/modules/transaction/views/saleCheque/_form.php
+END
+view.php
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/lanusa/!svn/ver/548/protected/modules/transaction/views/saleCheque/view.php
+END

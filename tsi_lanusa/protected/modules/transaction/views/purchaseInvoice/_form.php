@@ -1,0 +1,168 @@
+<div class="form">
+
+    <?php echo CHtml::beginForm(); ?>
+
+    <div class="container">
+        <div class="span-12">
+            <div class="row">
+                <?php echo CHtml::label('Penerimaan Faktur #', false); ?>
+				<span id="code_number">
+					<?php echo CHtml::encode($purchaseInvoice->header->getCodeNumber(PurchaseInvoice::CN_CONSTANT)); ?>
+				</span>	
+			</div>
+
+            <div class="row">
+                <?php echo CHtml::label('Tanggal', false); ?>
+                <?php
+                $this->widget('zii.widgets.jui.CJuiDatePicker', array(
+                    'model' => $purchaseInvoice->header,
+                    'attribute' => 'date',
+                    // additional javascript options for the date picker plugin
+                    'options' => array(
+                        'dateFormat' => 'yy-mm-dd',
+                    ),
+                    'htmlOptions' => array(
+                        'readonly' => true,
+                    ),
+                ));
+                ?>
+                <?php echo CHtml::error($purchaseInvoice->header, 'date'); ?>
+            </div>
+
+            <div class="row">
+                <?php echo CHtml::label('Catatan', ''); ?>
+                <?php echo CHtml::activeTextArea($purchaseInvoice->header, 'note', array('rows' => 5, 'cols' => 30)); ?>
+                <?php echo CHtml::error($purchaseInvoice->header, 'note'); ?>
+            </div>
+        </div>
+
+        <div class="span-12 last">
+			<div class="row">
+				<?php echo CHtml::activeLabelEx($purchaseInvoice->header, 'branch_id'); ?>
+				<?php if ($purchaseInvoice->header->isNewRecord): ?>
+					<?php echo CHtml::activeDropDownList($purchaseInvoice->header, 'branch_id', CHtml::listData(Branch::model()->findAll(), 'id', 'name'), array('empty' => '-- Pilih Perusahaan --',
+						'onchange' => CHtml::ajax(array(
+							'type' => 'POST',
+							'dataType' => "JSON",
+							'url' => CController::createUrl('ajaxJsonCodeNumber', array('id' => $purchaseInvoice->header->id)),
+							'success' => 'function(data) {
+								$("#code_number").html(data.codeNumber);
+							}',
+						)),
+					)); ?>
+					<?php echo CHtml::error($purchaseInvoice->header, 'branch_id'); ?>
+				<?php else: ?>
+					<?php echo CHtml::encode(CHtml::value($purchaseInvoice->header, 'branch.name')); ?>
+				<?php endif;?>
+			</div>
+
+            <div class="row">
+                <?php echo CHtml::label('Pembelian #', ''); ?>
+                <?php echo CHtml::activeTextField($purchaseInvoice->header, 'purchase_header_id', array('readonly' => true, 'onclick' => '$("#purchase-header-dialog").dialog("open"); return false;', 'onkeypress' => 'if (event.keyCode == 13) { $("#purchase-header-dialog").dialog("open"); return false; }')); ?>
+                <?php echo CHtml::openTag('span', array('id' => 'purchase_header_codeNumber')); ?>
+                <?php //echo CHtml::encode(CHtml::value($purchaseInvoice->header, 'purchase_header_codeNumber')); ?>
+                <?php echo CHtml::closeTag('span'); ?>
+                <?php echo CHtml::error($purchaseInvoice->header, 'purchase_header_id'); ?>
+
+                <?php
+                $this->beginWidget('zii.widgets.jui.CJuiDialog', array(
+                    'id' => 'purchase-header-dialog',
+                    // additional javascript options for the dialog plugin
+                    'options' => array(
+                        'title' => 'Purchase',
+                        'autoOpen' => false,
+                        'width' => 'auto',
+                        'modal' => true,
+                    ),
+                ));
+                ?>
+                <?php
+                $this->widget('zii.widgets.grid.CGridView', array(
+                    'id' => 'purchase-header-grid',
+                    'dataProvider' => $dataProvider,
+                    'filter' => $purchaseHeader,
+                    'selectionChanged' => 'js:function(id) {
+						$("#' . CHtml::activeId($purchaseInvoice->header, 'purchase_header_id') . '").val($.fn.yiiGridView.getSelection(id));
+						$("#purchase-header-dialog").dialog("close");
+						if ($.fn.yiiGridView.getSelection(id) == "")
+						{
+							$("#purchase_header_codeNumber").html("");
+							$("#supplier_company").html("");
+							$("#totalPurchase").html("");
+						}
+						else
+						{
+							$.ajax({
+								type: "POST",
+								dataType: "JSON",
+								url: "' . CController::createUrl('AjaxJsonPurchase', array('id' => $purchaseInvoice->header->id)) . '",
+								data: $("form").serialize(),
+								success: function(data) {
+									$("#purchase_header_codeNumber").html(data.purchase_header_codeNumber);
+									$("#supplier_company").html(data.supplier_company);
+									$("#totalPurchase").html(data.totalPurchase);
+								},
+							});
+						}
+					}',
+                    'columns' => array(
+                        array(
+							'name' => 'cn_ordinal',
+							'header' => 'Pembelian #',
+							'filter' => '<div style="display: inline-block">' . CHtml::activeTextField($purchaseHeader, 'cn_ordinal', array('maxLength' => 4, 'size' => 2)) . '</div>' .
+										'<div style="display: inline-block"> &nbsp; /' . PurchaseHeader::CN_CONSTANT . '/ &nbsp; </div>' .
+										'<div style="display: inline-block">' . CHtml::textField('CnMonth', $cnMonth, array('maxLength' => 4, 'size' => 2)) . '</div>' .
+										'<div style="display: inline-block"> &nbsp; / &nbsp; </div>' .
+										'<div style="display: inline-block">' . CHtml::activeTextField($purchaseHeader, 'cn_year', array('maxLength' => 2, 'size' => 2)) . '</div>',
+							'value' => '$data->getCodeNumber(PurchaseHeader::CN_CONSTANT)',
+							'htmlOptions' => array('style' => 'width: 200px'),
+						),
+                        'date',
+                        array(
+                            'name' => 'supplier_id',
+                            'filter' => CHtml::listData(Supplier::model()->findAll(), 'id', 'company'),
+                            'value' => '$data->supplier->company',
+                        ),
+                    ),
+                ));
+                ?>
+                <?php $this->endWidget('zii.widgets.jui.CJuiDialog'); ?>
+            </div>
+			
+			<?php $purchaseInvoicePurchase = $purchaseInvoice->header->purchaseHeader(array(
+				'with' => array(
+					'supplier:resetScope',
+				),
+			)); ?>
+			
+            <div class="row">
+                <?php echo CHtml::label('Total Pembelian', ''); ?>
+                <?php echo CHtml::openTag('span', array('id' => 'totalPurchase')); ?>
+                <?php echo CHtml::encode(Yii::app()->numberFormatter->format('#,##0.00', CHtml::value($purchaseInvoice->header, 'totalPurchase'))); ?>
+                <?php echo CHtml::closeTag('span'); ?>
+            </div>
+
+            <div class="row">
+               <?php echo CHtml::label('Supplier', ''); ?>
+                <?php echo CHtml::openTag('span', array('id' => 'supplier_company')); ?>
+                <?php echo CHtml::encode(CHtml::value($purchaseInvoicePurchase, 'supplier.company')); ?>
+                <?php echo CHtml::closeTag('span'); ?>
+            </div>
+
+            <div class="row">
+                <?php echo CHtml::activeLabelEx($purchaseInvoice->header, 'Nomor Faktur Supplier'); ?>
+                <?php echo CHtml::activeTextField($purchaseInvoice->header, 'reference'); ?>
+                <?php echo CHtml::error($purchaseInvoice->header, 'reference'); ?>
+            </div>
+        </div>
+    </div>
+
+    <hr />
+
+    <div class="row buttons">
+        <?php echo CHtml::submitButton('Submit', array('name' => 'Submit', 'confirm' => 'Are you sure you want to save?')); ?>
+    </div>
+
+    <?php echo CHtml::endForm(); ?>
+
+</div><!-- form -->

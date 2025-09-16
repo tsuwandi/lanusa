@@ -1,0 +1,261 @@
+<?php
+
+class ReceiveController extends Controller
+{
+
+	public function filters()
+	{
+		return array(
+			'access',
+		);
+	}
+
+	public function filterAccess($filterChain)
+	{
+		if ($filterChain->action->id === 'create' || $filterChain->action->id === 'ajaxHtmlAddProduct' || $filterChain->action->id === 'ajaxJsonPurchase' || $filterChain->action->id === 'ajaxHtmlRemoveProduct' || $filterChain->action->id === 'view' || $filterChain->action->id === 'memo')
+		{
+			if (!(Yii::app()->user->checkAccess('ntReceiveCreate') || Yii::app()->user->checkAccess('ntReceiveEdit') || Yii::app()->user->checkAccess('tReceiveCreate') || Yii::app()->user->checkAccess('tReceiveEdit') || Yii::app()->user->checkAccess('tsReceiveCreate') || Yii::app()->user->checkAccess('tsReceiveEdit')))
+				$this->redirect(array('/site/login'));
+		}
+		if ($filterChain->action->id === 'delete' || $filterChain->action->id === 'admin')
+		{
+			if (!(!Yii::app()->user->checkAccess('ntReceiveEdit') || Yii::app()->user->checkAccess('tReceiveEdit') || Yii::app()->user->checkAccess('tsReceiveEdit')))
+				$this->redirect(array('/site/login'));
+		}
+		
+		$filterChain->run();
+	}
+
+	public function actionCreate()
+	{
+		$receive = $this->instantiate(null);
+
+		
+
+		
+		$receive->header->is_non_tax = intval(isset($_GET['nt']));
+		$receive->header->admin_id = 1;//Yii::app()->user->id;
+		$receive->generateCodeNumber(1, date('m'), date('y'));
+		
+		$this->loadState($receive);
+
+		$purchaseHeader = Search::bind(new PurchaseHeader('search'), isset($_GET['PurchaseHeader']) ? $_GET['PurchaseHeader'] : array());
+
+		$error = false;
+
+		if (isset($_POST['Submit']))
+		{
+			$this->loadState($receive);
+			if ($receive->save(Yii::app()->db))
+				$this->redirect(array('view', 'id' => $receive->header->id));
+			else
+				$error = true;
+		}
+
+		$this->render('create', array(
+			'receive'=>$receive,
+			'purchaseHeader'=>$purchaseHeader,
+			'error'=>$error,
+		));
+	}
+	
+	public function actionUpdate($id)
+    {
+        $receive = $this->instantiate($id);
+
+        $receive->header->admin_id = 1;//Yii::app()->user->id;
+
+        $product = Search::bind(new Product('search'), isset($_GET['Product']) ? $_GET['Product'] : array());
+
+        $error = false;
+        if (isset($_POST['Submit']))
+        {
+            $this->loadState($receive);
+            if ($receive->save(Yii::app()->db))
+                $this->redirect(array('view', 'id' => $receive->header->id));
+            else
+                $error = true;
+        }
+
+        $this->render('create', array(
+            'receive'=>$receive,
+            'product'=>$product,
+            'error'=>$error,
+        ));
+    }
+
+	public function actionDelete($id)
+	{
+		if (Yii::app()->request->isPostRequest)
+		{
+			$receive= $this->loadModel($id);
+			if ($receive !== null)
+			{
+				$receive->is_inactive = ActiveRecord::INACTIVE;
+				$receive->update(array('is_inactive'));
+			}
+
+			if (!isset($_GET['ajax']))
+				$this->redirect(isset($_POST['returnUrl']) ? $_POST['returnUrl'] : array('admin'));
+		}
+		else
+			throw new CHttpException(400, 'Invalid request. Please do not repeat this request again.');
+	}
+
+	public function actionView($id)
+	{
+		$receive = $this->loadModel($id);
+
+		$this->render('view', array(
+			'receive'=>$receive,
+		));
+	}
+
+	public function actionMemo($id)
+	{
+		if (!(Yii::app()->user->checkAccess('administrator')))
+		{
+			if (!(isset(Yii::app()->session['receiveMemoAllowed']) && Yii::app()->session['receiveMemoAllowed'] === true))
+				$this->redirect(array('admin'));
+		}
+		
+		Yii::app()->session->remove('receiveMemoAllowed');
+		
+		$receive = $this->loadModel($id);
+		
+		$receiveHeaderText = ($receive->is_non_tax) ? '' : 'PT. Lanusa';
+		$receiveSupplier = ($receive->is_non_tax) ? $receive->purchaseHeader->supplier->name : $receive->purchaseHeader->supplier->company;
+
+		$this->render('memo', array(
+			'receive'=>$receive,
+			'receiveSupplier'=>$receiveSupplier,
+			'receiveHeaderText'=>$receiveHeaderText,
+		));
+	}
+	
+	public function actionAdmin()
+	{
+		$receive = Search::bind(new ReceiveHeader('search'), isset($_GET['ReceiveHeader']) ? $_GET['ReceiveHeader'] : array());
+
+		$supplierId = (isset($_GET['SupplierId'])) ? $_GET['SupplierId'] : '';
+
+		$dataProvider = $receive->search();
+		$dataProvider->criteria->join = "INNER JOIN tblla_receive_header receiveHeader ON (t.id = receiveHeader.id) AND (receiveHeader.is_inactive = 0)";
+//                $dataProvider->criteria->with = array('receiveHeader');
+		$dataProvider->criteria->compare('receiveHeader.supplier_id', $supplierId);
+
+		$this->render('admin', array(
+			'receive' => $receive,
+			'dataProvider' => $dataProvider,
+			'supplierId' => $supplierId,
+		));
+	}
+
+	
+
+	public function actionAjaxHtmlRemoveProduct($index, $id)
+	{
+		if (Yii::app()->request->isAjaxRequest)
+		{
+			$receive = $this->instantiate($id);
+			
+			$this->loadState($receive);
+
+
+			
+			$receive->removeProductAt($index);
+
+			$this->renderPartial('_detail', array(
+				'receive' => $receive,
+				'error' => false,
+			));
+		}
+	}
+
+	public function actionAjaxJsonPurchase($id)
+	{
+		if (Yii::app()->request->isAjaxRequest)
+		{
+			$receive = $this->instantiate($id);
+			
+			$this->loadState($receive);
+
+			$object = array(
+				'purchase_header_codeNumber' => $receive->header->purchaseHeader->codeNumber,
+				'supplier_company' => $receive->header->purchaseHeader->supplier->company,
+			);
+
+			echo CJSON::encode($object);
+		}
+	}
+
+	public function actionAjaxHtmlAddProduct($id)
+	{
+		if (Yii::app()->request->isAjaxRequest)
+		{
+			$receive = $this->instantiate($id);
+
+			$this->loadState($receive);
+
+
+			if (!isset($_POST['ReceiveDetail']))
+				$receive->details = array();
+
+			
+			if (isset($_POST['ReceiveHeader']['purchase_header_id']))
+				$receive->addProductByPurchase($_POST['ReceiveHeader']['purchase_header_id']);
+
+			$this->renderPartial('_detail', array(
+				'receive' => $receive,
+				'error' => false,
+			));
+		}
+	}
+	
+	public function instantiate($id)
+	{
+		if (empty($id))
+			$receive = new Receive(new ReceiveHeader(), array());
+		else
+		{
+			$receiveHeader = $this->loadModel($id);
+			$receive = new Receive($receiveHeader, $receiveHeader->receiveDetails);
+		}
+		
+		return $receive;
+	}
+	
+	public function loadModel($id)
+	{
+		$model = ReceiveHeader::model()->active()->findByPk($id);
+		if ($model === null)
+			throw new CHttpException(404, 'The requested page does not exist.');
+		return $model;
+	}
+
+	protected function loadState($receive)
+	{
+		if (isset($_POST['ReceiveHeader']))
+		{
+			$receive->header->attributes = $_POST['ReceiveHeader'];
+		}
+		if (isset($_POST['ReceiveDetail']))
+		{
+			foreach ($_POST['ReceiveDetail'] as $i => $item)
+			{
+				if (isset($receive->details[$i]))
+					$receive->details[$i]->attributes = $item;
+				else
+				{
+					$detail = new ReceiveDetail();
+					$detail->attributes = $item;
+					$receive->details[] = $detail;
+				}
+			}
+			if (count($_POST['ReceiveDetail']) < count($receive->details))
+				array_splice($receive->details, $i + 1);
+		}
+		else
+			$receive->details = array();
+	}
+}

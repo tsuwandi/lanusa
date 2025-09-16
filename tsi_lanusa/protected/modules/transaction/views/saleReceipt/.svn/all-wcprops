@@ -1,0 +1,47 @@
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/lanusa/!svn/ver/552/protected/modules/transaction/views/saleReceipt
+END
+update.php
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/lanusa/!svn/ver/552/protected/modules/transaction/views/saleReceipt/update.php
+END
+memo.php
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/lanusa/!svn/ver/548/protected/modules/transaction/views/saleReceipt/memo.php
+END
+create.php
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/lanusa/!svn/ver/552/protected/modules/transaction/views/saleReceipt/create.php
+END
+admin.php
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/lanusa/!svn/ver/551/protected/modules/transaction/views/saleReceipt/admin.php
+END
+_detail.php
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/lanusa/!svn/ver/552/protected/modules/transaction/views/saleReceipt/_detail.php
+END
+_form.php
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/lanusa/!svn/ver/552/protected/modules/transaction/views/saleReceipt/_form.php
+END
+view.php
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/lanusa/!svn/ver/548/protected/modules/transaction/views/saleReceipt/view.php
+END

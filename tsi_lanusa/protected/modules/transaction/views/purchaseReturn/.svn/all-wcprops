@@ -1,0 +1,47 @@
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/lanusa/!svn/ver/553/protected/modules/transaction/views/purchaseReturn
+END
+update.php
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/lanusa/!svn/ver/552/protected/modules/transaction/views/purchaseReturn/update.php
+END
+memo.php
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/lanusa/!svn/ver/548/protected/modules/transaction/views/purchaseReturn/memo.php
+END
+create.php
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/lanusa/!svn/ver/552/protected/modules/transaction/views/purchaseReturn/create.php
+END
+admin.php
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/lanusa/!svn/ver/547/protected/modules/transaction/views/purchaseReturn/admin.php
+END
+_detail.php
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/lanusa/!svn/ver/552/protected/modules/transaction/views/purchaseReturn/_detail.php
+END
+_form.php
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/lanusa/!svn/ver/553/protected/modules/transaction/views/purchaseReturn/_form.php
+END
+view.php
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/lanusa/!svn/ver/548/protected/modules/transaction/views/purchaseReturn/view.php
+END

@@ -1,0 +1,533 @@
+K 25
+svn:wc:ra_dav:version-url
+V 42
+/lanusa/!svn/ver/551/protected/models/base
+END
+DeliveryDetailBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/lanusa/!svn/ver/423/protected/models/base/DeliveryDetailBase.php
+END
+HandlingBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/lanusa/!svn/ver/306/protected/models/base/HandlingBase.php
+END
+AccountCategoryTypeBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/lanusa/!svn/ver/306/protected/models/base/AccountCategoryTypeBase.php
+END
+CategorySpecificationBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/lanusa/!svn/ver/306/protected/models/base/CategorySpecificationBase.php
+END
+ClassificationBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/lanusa/!svn/ver/306/protected/models/base/ClassificationBase.php
+END
+PurchaseReceiptDetailBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/lanusa/!svn/ver/423/protected/models/base/PurchaseReceiptDetailBase.php
+END
+ParameterBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/lanusa/!svn/ver/306/protected/models/base/ParameterBase.php
+END
+CategoryBrandBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/lanusa/!svn/ver/306/protected/models/base/CategoryBrandBase.php
+END
+JournalAccountingBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/lanusa/!svn/ver/306/protected/models/base/JournalAccountingBase.php
+END
+SalePaymentHeaderBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/lanusa/!svn/ver/539/protected/models/base/SalePaymentHeaderBase.php
+END
+AccountBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/lanusa/!svn/ver/306/protected/models/base/AccountBase.php
+END
+CategoryBrandHandlingBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/lanusa/!svn/ver/306/protected/models/base/CategoryBrandHandlingBase.php
+END
+PurchaseHeaderBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/lanusa/!svn/ver/483/protected/models/base/PurchaseHeaderBase.php
+END
+PurchasePaymentHeaderBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/lanusa/!svn/ver/539/protected/models/base/PurchasePaymentHeaderBase.php
+END
+BodyTypeBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/lanusa/!svn/ver/306/protected/models/base/BodyTypeBase.php
+END
+CategoryConnectionBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/lanusa/!svn/ver/306/protected/models/base/CategoryConnectionBase.php
+END
+RangeBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/lanusa/!svn/ver/306/protected/models/base/RangeBase.php
+END
+CategoryBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/lanusa/!svn/ver/306/protected/models/base/CategoryBase.php
+END
+PurchaseReturnHeaderBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/lanusa/!svn/ver/539/protected/models/base/PurchaseReturnHeaderBase.php
+END
+PurchaseChequeBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/lanusa/!svn/ver/539/protected/models/base/PurchaseChequeBase.php
+END
+CategoryClassificationConnectionBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/lanusa/!svn/ver/306/protected/models/base/CategoryClassificationConnectionBase.php
+END
+CategoryMaterialGradeThicknessBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/lanusa/!svn/ver/306/protected/models/base/CategoryMaterialGradeThicknessBase.php
+END
+WarehouseBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/lanusa/!svn/ver/306/protected/models/base/WarehouseBase.php
+END
+UnitBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/lanusa/!svn/ver/306/protected/models/base/UnitBase.php
+END
+CategoryClassificationBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/lanusa/!svn/ver/306/protected/models/base/CategoryClassificationBase.php
+END
+VarietyBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/lanusa/!svn/ver/306/protected/models/base/VarietyBase.php
+END
+SaleReturnDetailBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/lanusa/!svn/ver/423/protected/models/base/SaleReturnDetailBase.php
+END
+ExpenseDetailBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/lanusa/!svn/ver/423/protected/models/base/ExpenseDetailBase.php
+END
+DepositHeaderBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/lanusa/!svn/ver/423/protected/models/base/DepositHeaderBase.php
+END
+AccountCategoryBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/lanusa/!svn/ver/306/protected/models/base/AccountCategoryBase.php
+END
+AdminBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/lanusa/!svn/ver/366/protected/models/base/AdminBase.php
+END
+ReceiveHeaderBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/lanusa/!svn/ver/547/protected/models/base/ReceiveHeaderBase.php
+END
+CategoryMaterialGradeBrandBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/lanusa/!svn/ver/306/protected/models/base/CategoryMaterialGradeBrandBase.php
+END
+GradeBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/lanusa/!svn/ver/306/protected/models/base/GradeBase.php
+END
+TransferDetailBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/lanusa/!svn/ver/423/protected/models/base/TransferDetailBase.php
+END
+InventoryBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/lanusa/!svn/ver/487/protected/models/base/InventoryBase.php
+END
+SaleDownpaymentBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/lanusa/!svn/ver/539/protected/models/base/SaleDownpaymentBase.php
+END
+IndentDetailBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/lanusa/!svn/ver/423/protected/models/base/IndentDetailBase.php
+END
+AdjustmentDetailBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/lanusa/!svn/ver/423/protected/models/base/AdjustmentDetailBase.php
+END
+CategoryBrandDiscBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/lanusa/!svn/ver/306/protected/models/base/CategoryBrandDiscBase.php
+END
+SaleReceiptHeaderBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/lanusa/!svn/ver/548/protected/models/base/SaleReceiptHeaderBase.php
+END
+PaymentTypeBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/lanusa/!svn/ver/306/protected/models/base/PaymentTypeBase.php
+END
+DeliveryHeaderBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/lanusa/!svn/ver/483/protected/models/base/DeliveryHeaderBase.php
+END
+BranchBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/lanusa/!svn/ver/397/protected/models/base/BranchBase.php
+END
+PurchaseReceiptHeaderBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/lanusa/!svn/ver/548/protected/models/base/PurchaseReceiptHeaderBase.php
+END
+ConnectionMaterialBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/lanusa/!svn/ver/306/protected/models/base/ConnectionMaterialBase.php
+END
+BoardBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/lanusa/!svn/ver/306/protected/models/base/BoardBase.php
+END
+SaleInvoiceBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/lanusa/!svn/ver/539/protected/models/base/SaleInvoiceBase.php
+END
+MaterialBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/lanusa/!svn/ver/306/protected/models/base/MaterialBase.php
+END
+CategoryBrandConnectionBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/lanusa/!svn/ver/306/protected/models/base/CategoryBrandConnectionBase.php
+END
+JournalVoucherDetailBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/lanusa/!svn/ver/423/protected/models/base/JournalVoucherDetailBase.php
+END
+CategoryVarietyBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/lanusa/!svn/ver/306/protected/models/base/CategoryVarietyBase.php
+END
+BellowBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/lanusa/!svn/ver/306/protected/models/base/BellowBase.php
+END
+CategoryBrandBodyBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/lanusa/!svn/ver/306/protected/models/base/CategoryBrandBodyBase.php
+END
+PurchaseInvoiceBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/lanusa/!svn/ver/539/protected/models/base/PurchaseInvoiceBase.php
+END
+ProductBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/lanusa/!svn/ver/545/protected/models/base/ProductBase.php
+END
+SalePaymentDetailBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/lanusa/!svn/ver/423/protected/models/base/SalePaymentDetailBase.php
+END
+PurchaseDetailBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/lanusa/!svn/ver/423/protected/models/base/PurchaseDetailBase.php
+END
+ThicknessBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/lanusa/!svn/ver/306/protected/models/base/ThicknessBase.php
+END
+PurchasePaymentDetailBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/lanusa/!svn/ver/423/protected/models/base/PurchasePaymentDetailBase.php
+END
+CategoryGradeBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/lanusa/!svn/ver/306/protected/models/base/CategoryGradeBase.php
+END
+TypeBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/lanusa/!svn/ver/306/protected/models/base/TypeBase.php
+END
+PurchaseReturnDetailBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/lanusa/!svn/ver/423/protected/models/base/PurchaseReturnDetailBase.php
+END
+CategoryBrandTypeBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/lanusa/!svn/ver/306/protected/models/base/CategoryBrandTypeBase.php
+END
+SpecificationBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/lanusa/!svn/ver/306/protected/models/base/SpecificationBase.php
+END
+SaleReturnHeaderBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/lanusa/!svn/ver/551/protected/models/base/SaleReturnHeaderBase.php
+END
+ExpenseHeaderBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/lanusa/!svn/ver/423/protected/models/base/ExpenseHeaderBase.php
+END
+CategoryMaterialBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/lanusa/!svn/ver/306/protected/models/base/CategoryMaterialBase.php
+END
+BrandBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/lanusa/!svn/ver/306/protected/models/base/BrandBase.php
+END
+SaleChequeBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/lanusa/!svn/ver/539/protected/models/base/SaleChequeBase.php
+END
+CategoryClassificationMaterialBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/lanusa/!svn/ver/306/protected/models/base/CategoryClassificationMaterialBase.php
+END
+SupplierBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/lanusa/!svn/ver/499/protected/models/base/SupplierBase.php
+END
+TaxFormBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/lanusa/!svn/ver/306/protected/models/base/TaxFormBase.php
+END
+DepositDetailBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/lanusa/!svn/ver/423/protected/models/base/DepositDetailBase.php
+END
+CategoryMaterialGradeBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/lanusa/!svn/ver/306/protected/models/base/CategoryMaterialGradeBase.php
+END
+HistoryBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/lanusa/!svn/ver/306/protected/models/base/HistoryBase.php
+END
+ReceiveDetailBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/lanusa/!svn/ver/423/protected/models/base/ReceiveDetailBase.php
+END
+CategoryThicknessBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/lanusa/!svn/ver/306/protected/models/base/CategoryThicknessBase.php
+END
+CategoryTypeBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/lanusa/!svn/ver/306/protected/models/base/CategoryTypeBase.php
+END
+TransferHeaderBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/lanusa/!svn/ver/423/protected/models/base/TransferHeaderBase.php
+END
+IndentHeaderBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/lanusa/!svn/ver/483/protected/models/base/IndentHeaderBase.php
+END
+AdjustmentHeaderBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/lanusa/!svn/ver/423/protected/models/base/AdjustmentHeaderBase.php
+END
+DiscMaterialBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/lanusa/!svn/ver/306/protected/models/base/DiscMaterialBase.php
+END
+ConnectionBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/lanusa/!svn/ver/306/protected/models/base/ConnectionBase.php
+END
+CustomerBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/lanusa/!svn/ver/499/protected/models/base/CustomerBase.php
+END
+SaleReceiptDetailBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/lanusa/!svn/ver/423/protected/models/base/SaleReceiptDetailBase.php
+END
+CategoryClassificationVarietyBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/lanusa/!svn/ver/306/protected/models/base/CategoryClassificationVarietyBase.php
+END
+JournalVoucherHeaderBase.php
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/lanusa/!svn/ver/423/protected/models/base/JournalVoucherHeaderBase.php
+END

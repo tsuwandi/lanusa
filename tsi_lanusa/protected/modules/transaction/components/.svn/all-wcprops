@@ -1,0 +1,125 @@
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/lanusa/!svn/ver/556/protected/modules/transaction/components
+END
+SaleChequeTransaction.php
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/lanusa/!svn/ver/466/protected/modules/transaction/components/SaleChequeTransaction.php
+END
+JournalVoucher.php
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/lanusa/!svn/ver/552/protected/modules/transaction/components/JournalVoucher.php
+END
+PurchaseReceipt.php
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/lanusa/!svn/ver/552/protected/modules/transaction/components/PurchaseReceipt.php
+END
+SaleReturn.php
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/lanusa/!svn/ver/556/protected/modules/transaction/components/SaleReturn.php
+END
+Expense.php
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/lanusa/!svn/ver/552/protected/modules/transaction/components/Expense.php
+END
+SaleInvoiceTransaction.php
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/lanusa/!svn/ver/488/protected/modules/transaction/components/SaleInvoiceTransaction.php
+END
+PurchaseChequeTransaction.php
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/lanusa/!svn/ver/511/protected/modules/transaction/components/PurchaseChequeTransaction.php
+END
+Deposit.php
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/lanusa/!svn/ver/552/protected/modules/transaction/components/Deposit.php
+END
+SalePayment.php
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/lanusa/!svn/ver/552/protected/modules/transaction/components/SalePayment.php
+END
+Purchase.php
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/lanusa/!svn/ver/552/protected/modules/transaction/components/Purchase.php
+END
+SaleDownpaymentTransaction.php
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/lanusa/!svn/ver/511/protected/modules/transaction/components/SaleDownpaymentTransaction.php
+END
+Receive.php
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/lanusa/!svn/ver/556/protected/modules/transaction/components/Receive.php
+END
+PurchasePayment.php
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/lanusa/!svn/ver/552/protected/modules/transaction/components/PurchasePayment.php
+END
+Transfer.php
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/lanusa/!svn/ver/552/protected/modules/transaction/components/Transfer.php
+END
+Indent.php
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/lanusa/!svn/ver/552/protected/modules/transaction/components/Indent.php
+END
+Adjustment.php
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/lanusa/!svn/ver/552/protected/modules/transaction/components/Adjustment.php
+END
+PurchaseReturn.php
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/lanusa/!svn/ver/556/protected/modules/transaction/components/PurchaseReturn.php
+END
+SaleReceipt.php
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/lanusa/!svn/ver/552/protected/modules/transaction/components/SaleReceipt.php
+END
+PurchaseInvoiceTransaction.php
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/lanusa/!svn/ver/511/protected/modules/transaction/components/PurchaseInvoiceTransaction.php
+END
+Delivery.php
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/lanusa/!svn/ver/552/protected/modules/transaction/components/Delivery.php
+END

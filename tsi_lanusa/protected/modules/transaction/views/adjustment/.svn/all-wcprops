@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/lanusa/!svn/ver/552/protected/modules/transaction/views/adjustment
+END
+create.php
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/lanusa/!svn/ver/552/protected/modules/transaction/views/adjustment/create.php
+END
+_detail.php
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/lanusa/!svn/ver/552/protected/modules/transaction/views/adjustment/_detail.php
+END
+view.php
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/lanusa/!svn/ver/548/protected/modules/transaction/views/adjustment/view.php
+END

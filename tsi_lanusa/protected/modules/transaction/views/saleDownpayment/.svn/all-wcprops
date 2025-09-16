@@ -1,0 +1,47 @@
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/lanusa/!svn/ver/548/protected/modules/transaction/views/saleDownpayment
+END
+update.php
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/lanusa/!svn/ver/515/protected/modules/transaction/views/saleDownpayment/update.php
+END
+memo.php
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/lanusa/!svn/ver/548/protected/modules/transaction/views/saleDownpayment/memo.php
+END
+create.php
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/lanusa/!svn/ver/515/protected/modules/transaction/views/saleDownpayment/create.php
+END
+taxform.php
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/lanusa/!svn/ver/523/protected/modules/transaction/views/saleDownpayment/taxform.php
+END
+admin.php
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/lanusa/!svn/ver/544/protected/modules/transaction/views/saleDownpayment/admin.php
+END
+_form.php
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/lanusa/!svn/ver/548/protected/modules/transaction/views/saleDownpayment/_form.php
+END
+view.php
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/lanusa/!svn/ver/548/protected/modules/transaction/views/saleDownpayment/view.php
+END

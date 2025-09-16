@@ -1,0 +1,47 @@
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/lanusa/!svn/ver/463/protected/extensions/phpexcel/Classes/PHPExcel/Writer/Excel5
+END
+Workbook.php
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/lanusa/!svn/ver/463/protected/extensions/phpexcel/Classes/PHPExcel/Writer/Excel5/Workbook.php
+END
+BIFFwriter.php
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/lanusa/!svn/ver/463/protected/extensions/phpexcel/Classes/PHPExcel/Writer/Excel5/BIFFwriter.php
+END
+Worksheet.php
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/lanusa/!svn/ver/463/protected/extensions/phpexcel/Classes/PHPExcel/Writer/Excel5/Worksheet.php
+END
+Xf.php
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/lanusa/!svn/ver/463/protected/extensions/phpexcel/Classes/PHPExcel/Writer/Excel5/Xf.php
+END
+Parser.php
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/lanusa/!svn/ver/463/protected/extensions/phpexcel/Classes/PHPExcel/Writer/Excel5/Parser.php
+END
+Font.php
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/lanusa/!svn/ver/463/protected/extensions/phpexcel/Classes/PHPExcel/Writer/Excel5/Font.php
+END
+Escher.php
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/lanusa/!svn/ver/463/protected/extensions/phpexcel/Classes/PHPExcel/Writer/Excel5/Escher.php
+END

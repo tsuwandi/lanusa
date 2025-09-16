@@ -1,0 +1,130 @@
+10
+
+dir
+557
+http://pioneer/lanusa/protected/modules/report/views
+http://pioneer/lanusa
+
+
+
+2013-06-05T06:02:37.562500Z
+531
+itheresia
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+6cfde0eb-6eef-6e4b-9c89-586fd0a99577
+
+adjustment
+dir
+
+agingPayable
+dir
+
+agingSchedule
+dir
+
+balanceSheet
+dir
+
+bankBook
+dir
+
+default
+dir
+
+delivery
+dir
+
+deliveryPrice
+dir
+
+history
+dir
+
+hpp
+dir
+
+indent
+dir
+
+inventory
+dir
+
+journalVoucher
+dir
+
+layouts
+dir
+
+purchase
+dir
+
+purchaseCheque
+dir
+
+purchaseItems
+dir
+
+purchasePayment
+dir
+
+purchaseReceipt
+dir
+
+purchaseReturn
+dir
+
+receive
+dir
+
+receiveItem
+dir
+
+saleCheque
+dir
+
+saleCustomer
+dir
+
+saleDownpayment
+dir
+
+saleInvoice
+dir
+
+saleItem
+dir
+
+salePayment
+dir
+
+saleReceipt
+dir
+
+saleReturn
+dir
+
+stock
+dir
+
+stockGlobal
+dir
+
+stockLocal
+dir
+
+transfer
+dir
+
