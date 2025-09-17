@@ -1,0 +1,34 @@
+version: '3.8'
+
+services:
+  api-gateway:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - SPRING_PROFILES_ACTIVE=docker
+      - EUREKA_CLIENT_SERVICE_URL_DEFAULTZONE=http://eureka-server:8761/eureka/
+      - REDIS_HOST=redis
+    depends_on:
+      - eureka-server
+      - redis
+    networks:
+      - lanusa-network
+
+  eureka-server:
+    image: steeltoeoss/eureka-server:latest
+    ports:
+      - "8761:8761"
+    networks:
+      - lanusa-network
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    networks:
+      - lanusa-network
+
+networks:
+  lanusa-network:
+    driver: bridge
